@@ -1,0 +1,6 @@
+# XAUUSD Symmetric Grid Bot — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+metaapi-cloud-sdk>=27.0.0   # MetaAPI Cloud broker integration
+python-dotenv>=1.0.0         # .env credential loading
+aiohttp>=3.9.0               # Async HTTP (used internally by MetaAPI SDK)

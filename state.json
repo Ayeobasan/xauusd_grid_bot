@@ -1,0 +1,100 @@
+{
+  "buy_levels": [
+    {
+      "level": 1,
+      "side": "buy",
+      "price": 4479.24,
+      "lot": 0.01,
+      "order_id": "5663062849",
+      "position_id": null,
+      "status": "pending"
+    },
+    {
+      "level": 2,
+      "side": "buy",
+      "price": 4474.24,
+      "lot": 0.01,
+      "order_id": "5663062851",
+      "position_id": null,
+      "status": "pending"
+    },
+    {
+      "level": 3,
+      "side": "buy",
+      "price": 4469.24,
+      "lot": 0.02,
+      "order_id": "5663062853",
+      "position_id": null,
+      "status": "pending"
+    },
+    {
+      "level": 4,
+      "side": "buy",
+      "price": 4464.24,
+      "lot": 0.03,
+      "order_id": "5663062854",
+      "position_id": null,
+      "status": "pending"
+    },
+    {
+      "level": 5,
+      "side": "buy",
+      "price": 4459.24,
+      "lot": 0.05,
+      "order_id": "5663062855",
+      "position_id": null,
+      "status": "pending"
+    }
+  ],
+  "sell_levels": [
+    {
+      "level": 1,
+      "side": "sell",
+      "price": 4489.24,
+      "lot": 0.01,
+      "order_id": "5663062857",
+      "position_id": null,
+      "status": "pending"
+    },
+    {
+      "level": 2,
+      "side": "sell",
+      "price": 4494.24,
+      "lot": 0.01,
+      "order_id": "5663062858",
+      "position_id": null,
+      "status": "pending"
+    },
+    {
+      "level": 3,
+      "side": "sell",
+      "price": 4499.24,
+      "lot": 0.02,
+      "order_id": "5663062859",
+      "position_id": null,
+      "status": "pending"
+    },
+    {
+      "level": 4,
+      "side": "sell",
+      "price": 4504.24,
+      "lot": 0.03,
+      "order_id": "5663062860",
+      "position_id": null,
+      "status": "pending"
+    },
+    {
+      "level": 5,
+      "side": "sell",
+      "price": 4509.24,
+      "lot": 0.05,
+      "order_id": "5663062861",
+      "position_id": null,
+      "status": "pending"
+    }
+  ],
+  "anchor_price": 4484.24,
+  "daily_start_balance": 9943.6,
+  "total_cycles": 0,
+  "is_active": true
+}
